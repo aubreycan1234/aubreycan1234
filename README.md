@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **aubreycan1234/aubreycan1234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -13,4 +12,14 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+- 💬 **Ask me about:** [A hobby, favorite class, or topic you enjoy talking about]
 -->
+
+## Hi there, I'm Aubrey! 👋
+
+I'm a computer science student currently learning the ropes of coding, Git, and GitHub. I'm using this profile to track my progress and share what I build along the way.
+
+- 🌱 **Currently learning:** Python, HTML/CSS, JavaScript, C++, Git & GitHub
+- 🎯 **Goals:** Build my first few beginner projects and make my first open-source contribution
+- 📫 **How to reach me:** www.linkedin.com/in/aubreycanzoneri
+
